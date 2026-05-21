@@ -126,7 +126,8 @@ endif
 
 if has("autocmd")
   " Enter automatically into the files directory
-  autocmd BufEnter * silent! lcd %:p:h
+  " NOTE: diabled
+  "autocmd BufEnter * silent! lcd %:p:h
 
   autocmd BufNewFile,BufRead *.md setfiletype markdown
   "autocmd FileType markdown setlocal spell spelllang=en_us
