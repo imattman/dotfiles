@@ -20,6 +20,7 @@ OTEL  OpenTelemetry
 RAG   Retrieval-augmented generation (LLM enhanced by information retrieval system)
 RCA   Root Cause Analysis
 SAFe  Scaled Agile Framework
+SIMD  Single Instruction Multiple Data (CPU)
 ULID  Universally unique Lexicographically sortable IDentifier
 
 
