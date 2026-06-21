@@ -619,6 +619,7 @@ social_email() {
   fi
 
   echo -n "$SOCIAL_EMAIL" | $XCLIP
+  echo  "$SOCIAL_EMAIL copied to clipboard"
 }
 
 # colorize output of 'go test'
