@@ -12,14 +12,14 @@ tags:
 <C-v><C-m>   inserts '\r' (carriage return)
 <C-v><C-j>   inserts '\n'
 
-# To find additional documentation on special keys
-:help ins-special-keys
-
 # To list a searchable table of available mappings
 :help digraph-table
 
 # To view current mappings
 :digraphs
+
+# To find additional documentation on special keys
+:help ins-special-keys
 
 
 # Use <C-k> followed by digraph shortcut to insert symbol
@@ -49,6 +49,9 @@ symbol  digraph  description
 Π       *P       product
 «       <<       left-pointing double angle quotation mark
 »       >>       right-pointing double angle quotation mark
+⇐       <=       leftwards double arrow
+⇒       =>       rightwards double arrow
+÷       -:       division sign
 ±       +-       plus-minus sign
 ℅       co       care of
 µ       My       micro sign
