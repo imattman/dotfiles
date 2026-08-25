@@ -322,6 +322,7 @@ iabbrev :umbrella: ☔
 iabbrev :rain: 🌧️
 
 iabbrev :heart: ❤️
+iabbrev :tada: 🎉
 iabbrev :books: 📚
 iabbrev :notebook: 📓
 iabbrev :pen: ✒️
@@ -329,7 +330,9 @@ iabbrev :pencil: ✏️
 
 iabbrev :linux: 🐧
 iabbrev :penguin: 🐧
+iabbrev :robot: 🤖
 iabbrev :rust: 🦀
+
 
 
 " ------------------------------------------------------------
