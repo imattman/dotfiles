@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+
+# fail early
+set -eou pipefail
+
+if [[ -n "${DEBUG:=}" ]]; then
+  set -x
+fi
+
+THIS_SCRIPT="${0##*/}"
+BASE_DIR="$(cd "${0%/*}" && pwd)"
+
+DATE_CMD='date'
+
+usage() {
+  cat <<-EOU
+	Usage: $THIS_SCRIPT [OPTIONS]
+
+	Launches local Rust documentation server.
+
+	SEE
+	    rustup doc --serve
+	    rustup help doc
+
+	OPTIONS
+	   -h      Show this message
+
+EOU
+}
+
+precheck() {
+  if [[ ! $(command -v rustup) ]]; then
+    echo "'rustup' not found. Install Rust tools."
+    exit 1
+  fi
+}
+
+start_doc_server() {
+  rustup doc --serve
+}
+
+
+all() {
+  precheck
+  start_doc_server "$@"
+}
+
+
+
+if [[ $# -eq 0 ]]; then
+  all "$@"
+else
+  precheck
+  case "$1" in
+    help|-h|--help)
+      usage
+      exit 0
+      ;;
+    *)
+      all "$@"
+      ;;
+  esac
+fi
+
